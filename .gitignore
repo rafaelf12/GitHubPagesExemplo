@@ -1,0 +1,22 @@
+# Arquivos do macOS
+.DS_Store
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Chaves e credenciais
+*.pem
+*.key
+id_rsa
+id_ed25519
+.ssh/
+credentials.json
+secrets.json
+
+# Dependências futuras
+node_modules/
+
+# Arquivos de log
+*.log
